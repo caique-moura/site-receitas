@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.receitas {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.receita img {
+    width: 250px;
+    height: 180px;
+    cursor: pointer;
+}
+
+ul,
+ol {
+    display: inline-block;
+    text-align: left;
+}
+
+a {
+    display: block;
+    margin-top: 20px;
+}
